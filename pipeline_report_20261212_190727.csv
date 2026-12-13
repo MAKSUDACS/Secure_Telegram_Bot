@@ -1,0 +1,6 @@
+record_id,name,status
+1,Sample Alpha,clean
+2,Sample Beta,clean
+3,Sample Gamma,quarantined
+4,Sample Delta,clean
+5,Sample Epsilon,clean
